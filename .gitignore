@@ -1,0 +1,49 @@
+# .gitignore for a .NET / ASP.NET Core project
+# See https://github.com/github/gitignore for templates
+
+### Build Folders
+/bin/
+/obj/
+/out/
+
+### Visual Studio / Rider / VS Code
+/.vscode/
+/.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.iml
+
+### NuGet
+*.nupkg
+.nuget/
+packages/
+
+### Publish outputs
+/publish/
+*.Publish.xml
+
+### Test and coverage
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+### Logs
+*.log
+
+### Databases
+*.db
+*.mdf
+*.ldf
+
+### Certificates
+*.pfx
+
+### OS generated
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
